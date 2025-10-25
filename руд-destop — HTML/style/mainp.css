@@ -1,0 +1,275 @@
+.main-hero-section {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    margin-top: 35px;
+    margin-bottom: 100px;
+    z-index: 1;
+}
+
+.hero-image-container {
+    position: relative;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    width: 100%;
+    top: 385px;
+}
+
+.hero-title {
+    position: relative;
+    font-weight: 600;
+    font-size: 75.22px;
+    line-height: 100%;
+    letter-spacing: -2%;
+}
+
+.hero-meta {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    gap: 40px;
+    padding: 0 32px 32px 0;
+}
+
+.hero-month-date {
+    display: flex;
+    align-items: flex-end;
+    gap: 36px;
+}
+
+.hero-circle-btn {
+    width: 49px;
+    height: 49px;
+    background-color: #99CF63;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-circle-btn:hover {
+    background-color: #80b353;
+    transform: scale(1.05);
+}
+
+.hero-circle-btn img {
+    width: 22.57px;
+    height: 22.57px;
+    transition: transform 0.3s ease;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.hero-month-date2 {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 5px;
+}
+
+.hero-month {
+    font-family: 'Montserrat', Helvetica;
+    font-weight: 400;
+    font-size: 20px;
+    color: white;
+    line-height: 24px;
+    letter-spacing: 0%;
+}
+
+.hero-date {
+    font-family: 'Montserrat', Helvetica;
+    font-weight: 600;
+    font-size: 32px;
+    color: white;
+    line-height: 40px;
+    letter-spacing: 0%;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.arrow-container {
+    cursor: pointer;
+    position: relative;
+    width: 32px;
+    height: 32px;
+    margin-bottom: 8px;
+    z-index: 1001;
+}
+
+.hero-arrow {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.arrow-container.active .hero-arrow {
+    transform: rotate(180deg);
+}
+
+#monthModal {
+    display: none;
+    position: absolute;
+    top: calc(100% + 30px);
+    right: 0;
+    box-shadow: 0 12px 32px 0 rgba(0, 0, 0, 0.28);
+    z-index: 1002;
+    width: 265px;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    border-radius: 10px;
+}
+
+#monthModal.visible {
+    opacity: 1;
+}
+
+.month-item {
+    padding: 23px 36px;
+    cursor: pointer;
+    background: #f8f8f8;
+    color: #111;
+    font-family: 'Montserrat', Helvetica;
+    font-weight: 600;
+    font-size: 1.08em;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid #e0e0e0;
+    transition: background 0.3s, color 0.3s;
+    position: relative;
+}
+
+.month-item:last-child {
+    border-bottom: none;
+    border-radius: 0 0 10px 10px;
+}
+
+.month-item:first-child {
+    border-radius: 10px 10px 0 0;
+}
+
+.month-item:hover {
+    background: #e6f4d7;
+    color: #1a7f2e;
+}
+
+.month-item.active {
+    color: #99CF63;
+    transform: translateY(-4px);
+}
+
+.month-item.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 32px;
+    height: 4px;
+    background: #99CF63;
+    border-radius: 2px;
+}
+
+@media (max-width: 768px) {
+    .hero-image-container {
+        margin: 0 20px;
+        max-width: calc(100% - 40px);
+        height: 541.61px;
+        overflow: hidden;
+    }
+
+    .hero-title {
+        font-size: 36px;
+        margin: 0 0 20px 40px;
+    }
+
+    .hero-main-image {
+        width: 100%;
+        height: 100%;
+    }
+
+    .hero-meta {
+        right: 20px;
+        bottom: 20px;
+    }
+
+    .hero-month {
+        font-size: 18px;
+    }
+
+    .hero-date {
+        font-size: 28px;
+    }
+
+    .arrow-container {
+        margin-left: 20px;
+    }
+
+    #monthModal {
+        width: 180px;
+        font-size: 0.9em;
+        border-radius: 12px;
+    }
+
+    .month-item {
+        padding: 12px 20px;
+        font-size: 0.9em;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-image-container {
+        margin: 0 15px;
+        max-width: calc(100% - 30px);
+        height: 541.61px;
+        overflow: hidden;
+    }
+
+    .hero-title {
+        font-size: 28px;
+        margin: 0 0 15px 30px;
+    }
+
+    .hero-main-image {
+        width: 100%;
+        height: 100%;
+    }
+
+    .hero-meta {
+        right: 15px;
+        bottom: 15px;
+    }
+
+    .hero-month {
+        font-size: 16px;
+    }
+
+    .hero-date {
+        font-size: 24px;
+    }
+
+    .arrow-container {
+        margin-left: 15px;
+    }
+
+    #monthModal {
+        width: 160px;
+        font-size: 0.85em;
+        right: -5px;
+    }
+
+    .month-item {
+        padding: 10px 16px;
+        font-size: 0.85em;
+    }
+}

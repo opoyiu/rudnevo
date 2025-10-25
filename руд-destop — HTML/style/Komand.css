@@ -1,0 +1,166 @@
+.KOMAN {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    margin: 80px 0;
+}
+
+.KOMAN-section {
+    width: 1290px;
+    height: auto;
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 36px;
+}
+
+.KOMAN-name {
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 110%;
+    letter-spacing: -2%;
+}
+
+.KOMAN-card {
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    max-width: 1187px;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.KOMAN-card-1 {
+    border-radius: 15px;
+    width: 385px;
+    height: 587px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.koman-img-1,
+.koman-img-2,
+.koman-img-3,
+.koman-img-4,
+.koman-img-5,
+.koman-img-6 {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: width 0.5s ease-in-out, height 0.5s ease-in-out;
+}
+
+.KOMAN-card-1:hover .koman-img-1,
+.KOMAN-card-1:hover .koman-img-2,
+.KOMAN-card-1:hover .koman-img-3,
+.KOMAN-card-1:hover .koman-img-4,
+.KOMAN-card-1:hover .koman-img-5,
+.KOMAN-card-1:hover .koman-img-6 {
+    width: 385.33px;
+    height: 410px;
+}
+
+.KOMAN-card-1:hover .koman-img-2 {
+    height: 388px;
+}
+
+.KOMAN-card-1:hover .koman-img-3 {
+    height: 423px;
+}
+
+.KOMAN-card-1:hover .koman-img-4 {
+    height: 318px;
+}
+
+.KOMAN-card-1:hover .koman-img-5 {
+    height: 370px;
+}
+
+.KOMAN-card-1:hover .koman-img-6 {
+    height: 370px;
+}
+
+.KOMAN-card-1-text-1,
+.KOMAN-card-1-text-2,
+.KOMAN-card-1-text-3,
+.KOMAN-card-1-text-4,
+.KOMAN-card-1-text-5,
+.KOMAN-card-1-text-6 {
+    margin-top: 390px;
+    width: 336px;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    color: #FFFFFF;
+    gap: 16px;
+    transition: margin-top 0.5s ease-out;
+    opacity: 1;
+}
+
+.KOMAN-card-1:hover .KOMAN-card-1-text-1{
+    margin-top: 234px;
+}
+.KOMAN-card-1:hover .KOMAN-card-1-text-2{
+    margin-top: 212px;
+}
+.KOMAN-card-1:hover .KOMAN-card-1-text-3{
+    margin-top: 228px;
+}
+.KOMAN-card-1:hover .KOMAN-card-1-text-4{
+    margin-top: 142px;
+}
+.KOMAN-card-1:hover .KOMAN-card-1-text-5,
+.KOMAN-card-1:hover .KOMAN-card-1-text-6{
+    margin-top: 175px;
+}
+
+
+.KOMAN-card-1-text h2 {
+    font-size: 36px;
+    line-height: 110%;
+    font-weight: 700;
+}
+
+.KOMAN-card-1-text p {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.KOMAN-card-1 .popup,
+.KOMAN-card-1 .popup-1 {
+    position: absolute;
+    bottom: -100%;
+    background: #A3D86D;
+    color: #fff;
+    padding: 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 110%;
+    letter-spacing: -3%;
+    border-radius: 0 0 20px 20px;
+    opacity: 0;
+    transition: bottom 0.5s ease-in-out, opacity 0.5s ease-in-out;
+    z-index: 2;
+    text-align: left;
+    width: 100%;
+}
+
+.KOMAN-card-1 .popup-1{
+    font-size: 36px;
+}
+
+.KOMAN-card-1:hover .popup,
+.KOMAN-card-1:hover .popup-1 {
+    bottom: 0;
+    opacity: 1;
+}

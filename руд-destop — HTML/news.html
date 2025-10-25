@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Руднево</title>
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" type="image/svg+xml" href="public/Header/Group_114.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="style/Header.css">
+    <link rel="stylesheet" href="style/Footer.css">
+    <link rel="stylesheet" href="style/eventmap.css">
+    <link rel="stylesheet" href="style/mainp.css">
+    <link rel="stylesheet" href="style/news.css">
+    <link rel="stylesheet" href="style/mod-nov.css">
+</head>
+
+<body>
+
+    <div data-animate>
+        <!-- Header -->
+        <header>
+            <div class="head">
+                <div class="images_header">
+                    <div class="mosobr_logo">
+                        <img src="public/Header/mos.obr.svg" alt="Московское образование" />
+                        <div class='Rydnev'>
+                            <a href="index.html">
+                                <img src="public/Header/RudnevoHeader.svg" alt='Руднёво' />
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <nav>
+                    <ul class="text_header">
+                        <li class="general_text_header">
+                            <a class="text_container" href="AboutUs.html">О нас</a>
+                        </li>
+                        <li class="general_text_header">
+                            <a class="text_container" href="professions.html">Профессии</a>
+                        </li>
+                        <li class="general_text_header">
+                            <a class="text_container" href="index.html#partners">Партнеры</a>
+                        </li>
+                        <li class="general_text_header">
+                            <a class="text_container" href="index.html#Infrastructure">Инфраструктура</a>
+                        </li>
+                        <li class="general_text_header">
+                            <a class="text_container" href="index.html#contacts">Контакты</a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="timetable">
+                    <!-- href="РУДНЕВО_РАСПИСАНИЕ.pdf" download -->
+                    <a href="Rasp.html">
+                        <div class="timetable_button">
+                            <p class="timetable_text">Расписание</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="notification">
+                    <a href="#">
+                        <div class="notification_button">
+                            <img src="public/Header/bell.svg" alt="Уведомления" />
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Основное mainp -->
+        <section class="main-hero-section" id="news">
+            <div class="hero-image-container">
+                <img src="public/newsImg/Mask group.svg" alt="Hero Image" class="hero-main-image">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span>Новости<br>и события</span>
+                    </h1>
+                    <div class="hero-meta">
+                        <div class="hero-month-date">
+                            <button class="hero-circle-btn">
+                                <img src="public/newsImg/Notification Icon.svg" alt="Notification">
+                            </button>
+                            <div class="hero-month-date2">
+                                <span class="hero-month">Месяц</span>
+                                <span class="hero-date" id="currentMonth">Июнь 2025</span>
+                            </div>
+                        </div>
+                        <div class="arrow-container" id="arrowContainer">
+                            <img src="public/newsImg/Arrow.svg" alt="Arrow" class="hero-arrow">
+                            <div id="monthModal" style="display: none;">
+                                <div class="month-item" data-month="Июнь">Июнь</div>
+                                <div class="month-item" data-month="Июль">Июль</div>
+                                <div class="month-item" data-month="Август">Август</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- eventmap -->
+        <section class="event-list-section" id="history">
+            <div class="events-container">
+                <div class="event-item">
+                    <div class="event-card">
+                        <img src="public/newsImg/20-1345.svg" alt="Event Image" class="event-image">
+                        <div class="event-image-overlay"></div>
+                    </div>
+                    <div class="event-content">
+                        <div class="event-text">
+                            <h2 class="event-title-1">Студенты Политехнического колледжа представили инновационный
+                                проект, реализованный на базе Руднево</h2>
+                            <p class="event-description">Команда не просто выполнила поставленную задачу, но и творчески
+                                усовершенствовала проект, добавив впечатляющие ...</p>
+                        </div>
+                        <div class="event-full-text" style="display:none;">
+                            Команда не просто выполнила поставленную задачу, но и творчески усовершенствовала проект,
+                            добавив впечатляющие функциональные элементы:<br>
+                            <b>Рабочий пропеллер</b> – придал конструкции динамику и реалистичность.<br>
+                            <b>Стильная подсветка</b> – сделала проект визуально эффектным.<br>
+                            <b>Колёса и радиоуправление</b> – превратили статичную модель в мобильную и
+                            интерактивную!<br>
+                            Ребята успешно совместили слесарные работы с электромонтажными навыками, доказав, что даже в
+                            сжатые сроки можно создать нечто по-настоящему впечатляющее.<br>
+                            Их проект – отличный пример того, как креативность и техническая грамотность превращают
+                            стандартную задачу в нечто уникальное и современное!<br>
+                            Гордимся нашими студентами и их достижениями!
+                        </div>
+                        <div class="event-meta">
+                            <div class="event-date-time">
+                                <span class="event-date">20 ИЮНЯ</span>
+                                <span class="event-time">13:45</span>
+                            </div>
+                            <button class="event-btn">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="separator"></div>
+                <div class="event-item">
+                    <div class="event-card">
+                        <img src="public/newsImg/20-1345dveri.svg" alt="Event Image" class="event-image">
+                        <div class="event-image-overlay"></div>
+                    </div>
+                    <div class="event-content">
+                        <div class="event-text">
+                            <h2 class="event-title">День открытых дверей<br> в центре Руднево</h2>
+                            <p class="event-description">31 мая (суббота) и 1 июня (воскресенье) мы вновь открываем
+                                двери для всех, кто хочет познакомиться с нашим центром и возможностями в сфере
+                                автоматизации и промышленности ...</p>
+                        </div>
+                        <div class="event-full-text" style="display:none;">
+                            31 мая (суббота) и 1 июня (воскресенье) мы вновь открываем двери для всех, кто хочет
+                            познакомиться с нашим центром и возможностями в сфере автоматизации и
+                            промышленности.<br><br>
+                            <b>Что вас ждет:</b><br>
+                            — Экскурсия по центру – узнайте о наших программах и ресурсах.<br>
+                            — Встреча с ведущими работодателями – получите информацию о карьерных перспективах в сфере
+                            БАС и промышленности.<br>
+                            — Практические мастер-классы – попробуйте себя в востребованных профессиях и приобретите
+                            новые навыки.<br>
+                            Регистрация доступна по ссылке.<br>
+                            Суббота 31.05 <br>Воскресенье 01.06 <br><br>
+                            Проведите эти выходные с пользой – мы ждем вас!
+                        </div>
+                        <div class="event-meta">
+                            <div class="event-date-time">
+                                <span class="event-date">20 ИЮНЯ</span>
+                                <span class="event-time">13:45</span>
+                            </div>
+                            <button class="event-btn">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="separator"></div>
+                <div class="event-item">
+                    <div class="event-card">
+                        <img src="public/newsImg/densvar.svg" alt="Event Image" class="event-image">
+                        <div class="event-image-overlay"></div>
+                    </div>
+                    <div class="event-content">
+                        <div class="event-text">
+                            <h2 class="event-title">Поздравляем<br>с Днём сварщика!</h2>
+                            <p class="event-description">Сегодня мы чествуем профессионалов, чьё мастерство и точность
+                                создают прочные соединения, объединяя металл в надёжные конструкции ...</p>
+                        </div>
+                        <div class="event-full-text" style="display:none;">
+                            Сегодня мы чествуем профессионалов, чьё мастерство и точность создают прочные соединения,
+                            объединяя металл в надёжные конструкции.<br><br>
+                            Коллектив нашего центра искренне поздравляет всех специалистов сварочного дела! Пусть каждый
+                            ваш шов отличается безупречным качеством, а проекты воплощаются с высочайшей точностью.
+                            Желаем безопасных условий труда, стабильной загрузки и профессионального роста.<br><br>
+                            Ваш труд – это основа промышленного прогресса. Благодарим за ваш профессионализм и
+                            преданность делу!
+                        </div>
+                        <div class="event-meta">
+                            <div class="event-date-time">
+                                <span class="event-date">07 ИЮНЯ</span>
+                                <span class="event-time">13:30</span>
+                            </div>
+                            <button class="event-btn">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="separator"></div>
+                <div class="event-item">
+                    <div class="event-card">
+                        <img src="public/newsImg/3kstud.svg" alt="Event Image" class="event-image">
+                        <div class="event-image-overlay"></div>
+                    </div>
+                    <div class="event-content">
+                        <div class="event-text">
+                            <h2 class="event-title">3 000 студентов</h2>
+                            <p class="event-description">Прошли углубленную подготовку по востребованным<br>промышленным
+                                специальностям в инновационном<br>образовательном пространстве «Руднево» ...</p>
+                        </div>
+                        <div class="event-full-text" style="display:none;">
+                            Прошли углубленную подготовку по востребованным промышленным специальностям в инновационном
+                            образовательном пространстве «Руднево»
+                        </div>
+                        <div class="event-meta">
+                            <div class="event-date-time">
+                                <span class="event-date">07 ИЮНЯ</span>
+                                <span class="event-time">13:30</span>
+                            </div>
+                            <button class="event-btn">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="separator"></div>
+                <div class="event-item">
+                    <div class="event-card">
+                        <img src="public/newsImg/ZMR.svg" alt="Event Image" class="event-image">
+                        <div class="event-image-overlay"></div>
+                    </div>
+                    <div class="event-content">
+                        <div class="event-text">
+                            <h2 class="event-title">Задумка — Макет — Реальность</h2>
+                            <p class="event-description">Студенты колледжа КП №11 доказали: любая задача под силу, если
+                                работать в команде! 12 часов ушло на чертежи и 3D–модели. Еще 12 часов — на
+                                изготовление. Самый сложный этап — создание самолёт ...</p>
+                        </div>
+                        <div class="event-full-text" style="display:none;">
+                            Студенты колледжа КП №11 доказали: любая задача под силу, если работать в команде!<br><br>
+                            Герасенко Виктория, Сошников Федор и Юсипова Софья разработали и реализовали свой проект во
+                            Флагманском центре! 12 часов ушло на чертежи и 3D-модели. Еще 12 часов — на изготовление.
+                            Самый сложный этап — создание самолёта<br>
+                            Отличный пример командной работы и упорства!
+                        </div>
+                        <div class="event-meta">
+                            <div class="event-date-time">
+                                <span class="event-date">07 ИЮНЯ</span>
+                                <span class="event-time">13:30</span>
+                            </div>
+                            <button class="event-btn">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="separator"></div>
+            </div>
+            <div class="no-events-message" style="display: none;">
+                <p>Извините, на данный момент мероприятий на данный месяц не запланировано.</p>
+            </div>
+            <div class="pagination">
+                <button class="pagination-btn">НАЗАД</button>
+                <div class="pagination-numbers">
+                    <span class="pagination-number active">01</span>
+                    <span class="pagination-number">02</span>
+                    <span class="pagination-number">03</span>
+                </div>
+                <button class="pagination-btn">ДАЛЕЕ</button>
+            </div>
+        </section>
+    </div>
+    <div data-animate>
+        <!-- Footer -->
+        <footer class="footer" id="contacts">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-section">
+                        <img src="public/Footer/Group_114.svg" alt="Logo" />
+                        <img src="public/Footer/logo.svg" alt="Logo text" />
+                    </div>
+                    <p>
+                        Руднево — площадка практической подготовки колледжей Москвы. Инновационное образовательное
+                        пространство мультипрофессиональной подготовки в области промышленности на территории Особой
+                        экономической зоны «Технополис Москва».
+                    </p>
+                    <div class="social-icons">
+                        <a href="https://vk.com/ppprudnevo" target="_blank">
+                            <div class='K'>
+                                <img src="public/Footer/vector1.svg"></img>
+                            </div>
+                        </a>
+                        <a href="https://t.me/ppprudnevo" target="_blank">
+                            <div class='K'>
+                                <img src="public/Footer/Layer_2.svg"></img>
+                            </div>
+                        </a>
+                        <div class='K' id="show-phone-modal" style="position: relative;">
+                            <img src="public/Footer/devices.svg"></img>
+                            <div id="phoneModal" class="phone-modal">
+                                <div class="phone-modal-content">
+                                    <span class="phone-modal-close" id="closePhoneModal"></span>
+                                    <p1>+7 (495)-181-75-23</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class='K'>
+                            <img src="public/Footer/filled.svg"></img>
+                            <div id="emailModal" class="email-modal">
+                                <div class="email-modal-content">
+                                    <span class="phone-modal-close" id="closeEmailModal"></span>
+                                    <p1>ppprudnevo@edu.mos.ru</p1>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="https://yandex.ru/maps/213/moscow/house/sochinskaya_ulitsa_14as1/Z04YfwVpTUYGQFtvfXtwdXVqZg==/?ll=37.929432%2C55.714993&z=17"
+                            target="_blank">
+                            <div class='K'>
+                                <img src="public/Footer/fa6-solid-location-dot.svg"></img>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <nav class="footer-nav">
+                    <div class="footer-nav-column">
+                        <h3>О нас</h3>
+                        <ul>
+                            <li><a href="AboutUs.html">История флагманского центра </a></li>
+                            <li><a href="Komand.html">Преподаватели</a></li>
+                            <li><a href="news.html">Новости и события</a></li>
+                            <li><a href="index.html#rewies">Отзывы студентов</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-column-2">
+                        <div class="footer-nav-column">
+                            <h3>Профессии</h3>
+                            <ul>
+                                <li><a href="./professions.html#NAP-POD">Направления подготовки</a></li>
+                                <li><a href="#">Поступление</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-nav-column">
+                            <h3>Партнеры</h3>
+                            <ul>
+                                <li><a href="partner.html">Промышленные партнёры</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="footer-nav-column">
+                        <h3>Инфраструктура</h3>
+                        <ul>
+                            <li><a href="index.html#Infrastructure">Мастерские и лаборатории</a></li>
+                            <li><a href="index.html#Infrastructure">Аудитории </a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Модальное окно для новости -->
+    <div id="newsModal">
+        <div id="newsModalContent">
+            <button id="closeNewsModal">&times;</button>
+            <img id="modalNewsImg" src="" alt="Новость">
+            <div class="text-news">
+                <h2 id="modalNewsTitle"></h2>
+                <p id="modalNewsText"></p>
+                <div id="modalNewsDate"></div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="script/Footer.js"></script>
+    <script src="script/eventmap.js"></script>
+</body>
+
+</html>

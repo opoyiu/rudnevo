@@ -1,0 +1,142 @@
+.contactPopup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.contactPopup.active {
+  display: flex;
+  opacity: 1;
+}
+
+.popupContainer {
+  background-color: white;
+  border-radius: 20px;
+  padding: 10px 22px;
+  width: 100%;
+  max-width: 500px;
+  position: relative;
+  transform: translateY(50px);
+  transition: transform 0.3s ease;
+}
+
+.contactPopup.active .popupContainer {
+  transform: translateY(0);
+}
+
+.exitIcon {
+  position: absolute;
+  top: 16px;
+  right: 30px;
+  font-size: 24px;
+  cursor: pointer;
+  transform: scale(1.6);
+  color: #010205;
+  transition: color 0.3s ease;
+  will-change: transform, box-shadow;
+}
+
+.exitIcon:hover {
+  color: #000;
+}
+
+.popupTitle {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  color: #010205;
+  font-size: 24px;
+  margin-bottom: 14px;
+  text-align: left;
+}
+
+.fieldContainer {
+  margin-bottom: 16px;
+}
+
+.fieldContainer label {
+  display: block;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  color: #010205;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.fieldContainer input,
+.fieldContainer textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  color: #010205;
+}
+
+.fieldContainer textarea {
+  height: 120px;
+  resize: vertical;
+}
+
+.submitQuestion {
+  width: 100%;
+  padding: 16px;
+  border-radius: 50px;
+  border: 1px solid #010205;
+  background-color: #010205;
+  color: white;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submitQuestion:hover {
+  background-color: #333;
+  border-color: #333;
+  transform: translateY(-2px);
+}
+
+.validationMessage {
+  text-align: left;
+  color: red;
+  font-size: 14px;
+  display: none;
+  margin-top: 8px;
+}
+
+#confirmationMessage {
+  display: none;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  color: #010205;
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+  margin-top: 10px;
+}
+
+#confirmationMessage span{
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  color: #010205;
+  font-size: 24px;
+  margin-bottom: 25px;
+}
+
+#confirmationMessage.active {
+  display: block;
+  opacity: 1;
+}

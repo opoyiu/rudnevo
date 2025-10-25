@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body,
+html {
+  width: 100%;
+  height: 100%;
+  overflow-x: auto;
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.5;
+  min-height: 100vh;
+  background-color: #F5F5F5;
+  will-change: scroll-position;
+  scroll-behavior: smooth;
+  transition: scroll-behavior 3s ease;
+  color: #222222;
+}
+
+.section_third {
+  scroll-margin-top: 60px;
+}
+
+.partners {
+  scroll-margin-top: 500px;
+}
+
+.testimonials-section {
+  scroll-margin-top: 250px;
+}
+
+a {
+  text-decoration: none;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 0.5s, transform 0.5s;
+}
+
+.fade-up {
+  animation: fadeUp 1s ease-out forwards;
+}
+
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+video::-webkit-media-controls-picture-in-picture-button {
+  display: none !important;
+}

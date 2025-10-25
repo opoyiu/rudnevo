@@ -1,0 +1,137 @@
+.contain {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 150px;
+  position: relative;
+}
+
+.prof-card-container{
+  width: 1388px;
+  height: fit-content;
+  padding: 64px;
+  border-radius: 24px;
+  gap: 48px;
+  background-color: #FFFFFF;
+}
+
+.prof-header{
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 48px;
+}
+
+.prof-header h2{
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 130%;
+  letter-spacing: -3%;
+  color: #010205;
+}
+
+.header-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.prof-header-right {
+  display: flex;
+  align-items: flex-end;
+}
+
+.header-right span {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  color: #010205;
+}
+
+.cards-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 36px;
+  width: 100%;
+  align-items: center;
+}
+
+.direction-card { 
+  min-height: 236px;
+  min-width: 288px;
+  border-radius: 20px;
+  gap: 24px;
+  border: 1px solid #CACACA;
+  background-color: white;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  cursor: pointer;
+}
+
+.direction-card:hover {
+  background-color: #99CF63;
+  border: 1px solid transparent;
+}
+.direction-card:hover {
+  color: white;
+}
+
+.direction-card:hover .text-content h3,
+.direction-card:hover .text-content p {
+  color: white;
+}
+.direction-card:hover .text-content h3,
+.direction-card:hover .text-content p,
+.direction-card:hover .text-content h6,
+.direction-card:hover .open-k.open .open-k-l {
+  color: white;
+}
+.direction-card:nth-child(4) .text-content p {
+  padding-top: 25px;
+}
+.card-conte {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  background-position: center;
+  background-size: cover;
+}
+
+.text-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.text-content h3 {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 40px;
+  letter-spacing: -2%;
+  color: black;
+  transition: color 0.3s ease;
+}
+
+
+.direction-card:nth-child(4) .text-content h3 {
+  font-size: 20px;
+  line-height: 20px;
+}
+
+.direction-card:nth-child(3) .text-content h3 {
+  line-height: 24px;
+}
+
+.text-content p,
+.text-content h6 {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  color: #222222;
+  letter-spacing: -2%;
+  transition: color 0.3s ease;
+}

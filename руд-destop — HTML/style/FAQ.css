@@ -1,0 +1,169 @@
+.faq {
+  display: flex;
+  justify-content: center;
+}
+
+.rectangle {
+  display: flex;
+  justify-content: center;
+  background-color: #FFFFFF;
+  border-radius: 26px;
+  padding: 20px;
+  width: 1408px;
+  height: auto;
+}
+
+.group-1 {
+  margin-top: 30px;
+  margin-left: 70px;
+  margin-right: 90px;
+}
+
+.text {
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 130%;
+}
+
+.text_2 {
+  color: #878C91;
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 30px;
+  line-height: 140%;
+}
+
+.foot {
+  margin-top: 40px;
+  position: relative;
+  display: flex;
+  width: fit-content;
+  justify-content: center;
+  align-items: center;
+}
+
+.vopr {
+  width: 175px;
+  height: 55px;
+  border: 1px solid black;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 700;
+  color: black;
+  cursor: pointer;
+  outline: none;
+  font-family: "Montserrat", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-color: rgba(0, 0, 0, 0);
+  margin-right: 50px;
+  transition: all 0.3s ease;
+  will-change: all;
+}
+
+.vopr:hover {
+  color: #ffffff;
+  background-color: #000;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(1, 2, 5, 0.2);
+}
+
+.contacts{
+  color: #010205;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: 0%;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 180%;
+  letter-spacing: 0%;
+  transition: all 0.3s ease;
+  will-change: all;
+}
+
+.contacts:hover{
+  transform: translateY(-2px);
+}
+button span,
+button::before,
+button::after {
+  background-color: transparent !important;
+}
+
+button * {
+  background-color: transparent !important;
+}
+
+.accordion {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  max-width: 627px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  margin-right: 60px;
+}
+
+.accordion-item {
+  border-bottom: 1px solid black;
+}
+
+.accordion-item:first-child {
+  border-top: 1px solid black;
+}
+
+.accordion-header {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  appearance: none;
+}
+
+.accordion-header span:first-child {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 140%;
+  letter-spacing: -3%;
+  color: #010205;
+  text-align: left;
+}
+
+.accordion-icon {
+  font-size: 18px;
+  font-weight: bold;
+  color: #010205;
+  align-items: center;
+  display: flex;
+  transition: transform 0.3s ease;
+}
+
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  padding-right: 20px;
+  transition: max-height 0.5s ease-in-out, opacity 0.5s ease-in-out;
+  will-change: max-height, oparacity;
+  padding: 0 15px;
+}
+
+.accordion-content p {
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  color: #878C91;
+  font-weight: 500;
+  line-height: 140%;
+  margin: 10px 0 15px 0;
+}
+
+.accordion-item.active .accordion-content {
+  opacity: 1;
+}

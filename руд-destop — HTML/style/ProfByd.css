@@ -1,0 +1,107 @@
+.Prof-byd {
+    display: flex;
+    position: relative;
+    justify-content: center;
+    width: 100%;
+    height: 300px;
+}
+
+.FON {
+    width: 1408px;
+    height: 235px;
+    display: flex;
+    position: relative;
+    align-items: center;
+}
+
+.NEB img {
+    width: 1408px;
+    height: 235px;
+    border-radius: 30px;
+}
+
+.Zdan img {
+    width: 296px;
+    height: 253px;
+}
+
+.Zdan {
+    top: -20px;
+    left: 690px;
+    position: absolute;
+    display: flex;
+}
+
+.Text {
+    position: absolute;
+    display: flex;
+    margin-left: 64px;
+    margin-right: 21px;
+}
+
+.Text p {
+    color: rgba(255, 255, 255, 1);
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 110%;
+    letter-spacing: -2%;
+}
+
+.Button-ttt {
+    position: absolute;
+    display: flex;
+    left: 1040px;
+}
+
+.flex-items-center {
+    width: 289px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 1);
+    border-radius: 70px;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 140%;
+    letter-spacing: -2%;
+    color: #010205;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    will-change: background-color, color, transform, box-shadow;
+}
+
+.flex-items-center p {
+    margin: 0; 
+    flex-shrink: 0; 
+}
+
+.flex-items-center img {
+    margin-left: 10px;
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0; 
+    transition: opacity 0.3s ease; 
+}
+
+.flex-items-center:hover {
+    background-color: #000000;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(1, 2, 5, 0.2);
+}
+
+.flex-items-center img {
+    opacity: 1;
+}
+
+.flex-items-center:hover img {
+    opacity: 0;
+}
+
+.flex-items-center:hover img[src="./public/indexImg/ProfByd/bel.svg"] {
+    opacity: 1;
+}

@@ -1,0 +1,162 @@
+.gerp {
+  width: 100%;
+  min-height: 543px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  margin-top: 70px;
+  margin-bottom: 50px;
+}
+
+.quote-block {
+  max-width: 1320px;
+  width: 100%;
+  display: none;
+  flex-direction: column;
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.quote-block:not(.hidden) {
+  display: flex;
+  opacity: 1;
+}
+
+.flover {
+  display: flex;
+  text-align: left;
+  justify-content: center;
+  align-items: flex-start;
+  overflow: hidden;
+  min-height: 200px;
+}
+
+.flover p {
+  font-size: 29px;
+  font-weight: 600;
+  line-height: 140%;
+  max-width: 1320px;
+  width: 100%;
+  margin: 0 auto;
+  opacity: 1;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.flover p.fade-out {
+  opacity: 0;
+}
+
+.geng {
+  display: flex;
+  width: 100%;
+  max-width: 1320px;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 74px;
+}
+
+.geng-img-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.4s ease-in-out, transform 0.4s ease-in-out;
+}
+
+.geng-img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+}
+
+.geng-img-container.fade-out {
+  opacity: 0;
+  transform: translateY(0);
+}
+
+.geng-img-container.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.yuy {
+  display: flex;
+  flex-direction: column;
+  margin-left: 24px;
+}
+
+.yuy p {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 180%;
+  color: #000000;
+  margin: 0;
+}
+
+.yuy span {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 180%;
+  color: #878C91;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+  width: 300px;
+}
+
+.nav-button {
+  width: 88px;
+  height: 56px;
+  border: 1px solid black;
+  border-radius: 70px;
+  background: none;
+  cursor: pointer;
+  outline: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.nav-button.right {
+  background-color: black;
+}
+
+.nav-button img {
+  transition: all 0.3s ease;
+}
+
+.nav-text {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #57575766;
+  line-height: 180%;
+  width: 45px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.nav-text span {
+  color: black;
+  text-decoration: underline;
+}
+
+.nav-button:hover {
+  background-color: #010205;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(1, 2, 5, 0.2);
+}
+
+.nav-button.right:hover {
+  background-color: transparent;
+}
+
+.nav-button,
+.nav-text {
+  user-select: none;
+}

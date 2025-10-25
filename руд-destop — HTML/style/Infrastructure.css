@@ -1,0 +1,792 @@
+.section_third {
+    display: flex;
+    position: relative;
+    justify-content: center;
+    min-width: 1440px;
+    margin-top: 100px;
+    height: 800px;
+}
+
+.background_image {
+    position: absolute;
+    border-radius: 30px;
+    width: 1408px;
+    height: 810px;
+    z-index: 1;
+}
+
+.all_third {
+    width: 1408px;
+    height: 810px;
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+}
+
+.header_button-text {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 450px;
+    margin-left: 60px;
+}
+
+.text_section_third {
+    margin-top: 60px;
+    position: relative;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 130%;
+    letter-spacing: -3%;
+    margin-bottom: 43px;
+    color: #FFFFFF;
+}
+
+/* Главный контейнер инфраструктуры */
+.infrastructure-main-container {
+    display: flex !important;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 5;
+    background: transparent;
+}
+.Kab-N5-1,
+.Kab-N5-2,
+.Kab-N5-3,
+.Kab-N4-1,
+.Kab-N4-2,
+.Kab-N4-3,
+.Kab-N3-1,
+.Kab-N3-2,
+.Kab-N3-3,
+.Kab-N3-4,
+.Kab-N3-5,
+.Kab-N2-6,
+.Kab-N2-5,
+.Kab-N2-4,
+.Kab-N2-3,
+.Kab-N2-2,
+.Kab-N2-1,
+.Kab-N1-4,
+.Kab-N1-3,
+.Kab-N1-2,
+.Kab-N1-1{
+    position: absolute;
+    border-radius: 5px;
+    background-color: #000000;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 52px;
+    height: 28px;
+}
+
+
+
+.Kab-N3-1{
+    top: 165px;
+    left: 127px;
+}
+.Kab-N3-2{
+    top: 160px;
+    left: 420px;
+}
+.Kab-N3-3{
+    top: 110px;
+    left: 645px;
+}
+.Kab-N3-4{
+    top: 375px;
+    left: 330px;
+}
+.Kab-N3-5{
+    top: 385px;
+    left: 210px;
+}
+
+
+.Kab-N1-2{
+    left: 780px;
+    top: 106px;
+}
+.Kab-N1-3{
+    left: 783px;
+    top: 260px;
+}
+.Kab-N1-4{
+    left: 550px;
+    top: 350px;
+}
+.Kab-N1-1{
+    left: 150px;
+    top: 150px;
+}
+
+
+
+.Kab-N2-1{
+    top: 170px;
+    left: 117px;
+}
+.Kab-N2-2{
+    top: 155px;
+    left: 366px;
+}
+.Kab-N2-3{
+    top: 93px;
+    left: 574px;
+}
+.Kab-N2-4{
+    top: 280px;
+    left: 587px;
+}
+.Kab-N2-5{
+    top: 432px;
+    left: 608px;
+}
+.Kab-N2-6{
+    top: 446px;
+    left: 87px;
+}
+
+
+
+.Kab-N4-1{
+    top: 137px;
+    left: 370px;
+}
+.Kab-N4-2{
+    top: 363px;
+    left: 610px;
+}
+.Kab-N4-3{
+    top: 365px;
+    left: 450px;
+}
+
+
+
+.Kab-N5-1{
+    top: 145px;
+    left: 375px;
+}
+.Kab-N5-2{
+    top: 380px;
+    left: 573px;
+}
+.Kab-N5-3{
+    top: 380px;
+    left: 470px;
+}
+
+.Kab-N5-1 p,
+.Kab-N5-2 p,
+.Kab-N5-3 p,
+.Kab-N4-1 p, 
+.Kab-N4-2 p,
+.Kab-N4-3 p,
+.Kab-N3-1 p,
+.Kab-N3-2 p,
+.Kab-N3-3 p,
+.Kab-N3-4 p,
+.Kab-N3-5 p,
+.Kab-N2-6 p,
+.Kab-N2-5 p,
+.Kab-N2-4 p,
+.Kab-N2-3 p,
+.Kab-N2-2 p,
+.Kab-N2-1 p,
+.Kab-N1-4 p,
+.Kab-N1-3 p,
+.Kab-N1-2 p,
+.Kab-N1-1 p{
+    font-size: 28px;
+    color: white;
+    font-weight: 600;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+.infrastructure-left-section {
+    width: 300px;
+    margin-left: 60px;
+    display: flex;
+    flex-direction: column;
+
+}
+.name-inf{
+    display: flex;
+    position: relative;
+    flex-direction: column;
+}
+.name-inf h1{
+    font-size: 48px;
+    color: #FFFFFF;
+    font-weight: 600;
+    height: 60px;
+}
+.name-inf p{
+    font-size: 16px;
+    color: #878C91;
+    font-weight: 500;
+
+}
+
+.infrastructure-right-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 40px;
+}
+
+.infrastructure-main-image {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.infrastructure-main-image img {
+    position: absolute;
+    display: flex;
+    top: -210px;
+}
+.PD-1{
+    position: absolute;
+    top: 381px !important;
+    left: 520px;
+    width: 700px;
+    height: 180px;
+    opacity: 0.6;
+}
+.PD-2{
+    position: absolute;
+    top: 322px !important;
+    left: 520px;
+    width: 700px;
+    height: 180px;
+    opacity: 0.6;
+}
+.PD-3{
+    position: absolute;
+    top: 268px !important;
+    left: 520px;
+    width: 700px;
+    height: 180px;
+    opacity: 0.6;
+}
+.PD-4{
+    position: absolute;
+    top: 215px !important;
+    left: 520px;
+    width: 700px;
+    height: 180px;
+    opacity: 0.6;
+}
+.PD-5{
+    position: absolute;
+    top: 195px !important;
+    left: 715px;
+    width: 505px;
+    height: 105px;
+    opacity: 0.6;
+}
+
+
+.infrastructure-main-image .PD-1,
+.infrastructure-main-image .PD-2,
+.infrastructure-main-image .PD-3,
+.infrastructure-main-image .PD-4,
+.infrastructure-main-image .PD-5 {
+    position: absolute;
+    object-fit: contain;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    display: block;
+}
+
+.floor-navigation {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 30px;
+    height: 450px;
+    gap: 5px;
+}
+.Etaw{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 75px;
+    height: 80px;
+    border: 3px solid #878C91;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 
+        border-color 0.2s,
+        color 0.2s,
+        background 0.2s,
+        box-shadow 0.2s;
+}
+
+.Etaw h1{
+    color: #878C91;
+    font-size: 45px;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.Etaw:hover {
+    border-color: #CCFF9A;
+    background: #99CF63;
+    box-shadow: 0 0 20px 0 #99CF63, 0 0 40px 0 #99CF6355;
+}
+
+.Etaw:hover h1 {
+    color: #ffffff;
+}
+
+.Etaw.active {
+    background: #00A651;
+    border: 2px solid #00A651;
+    box-shadow: 0 0 20px rgba(0, 166, 81, 0.5);
+}
+
+.Etaw.active h1 {
+    color: #ffffff;
+}
+
+/* Стили для кнопки "Назад" */
+.back-to-main {
+    position: absolute;
+    z-index: 10;
+    top: 20px;
+    left: 60px;
+    background: none;
+    border: 1px solid #FFFFFF;
+    width: 88px;
+    height: 56px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.back-to-main:hover {
+    background: #8BC34A;
+}
+
+.third_button_container {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    z-index: 10;
+}
+
+.third_button {
+    width: 236px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 24px;
+    border-radius: 50px;
+    border: 1.2px solid white;
+    background-color: transparent;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.4s ease, color 0.4s ease, border 0.4s ease;
+}
+
+.text_button_third {
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 140%;
+    letter-spacing: -2%;
+}
+
+.text_button_third span{
+    font-size: 20px;
+}
+
+.third_button_green {
+    background-color: #99CF63;
+    color: black;
+    border: none;
+}
+
+.floor {
+    position: absolute;
+    left: 0;
+    top: 190px;
+    width: 100%;
+    height: 100%;
+    z-index: 6;
+    opacity: 0;
+    transform: translateX(0);
+    transition: opacity 0.4s ease 0.4s, transform 0.4s ease 0.4s; /* Задержка 0.4s для появления */
+    pointer-events: none;
+}
+
+.floor.active {
+    opacity: 1;
+    transform: translateX(0);
+    pointer-events: auto;
+    transition: opacity 0.4s ease 0.4s, transform 0.4s ease 0.4s; /* Задержка 0.4s для появления */
+}
+
+.hidden {
+    opacity: 0;
+    transform: translateX(0);
+    pointer-events: none;
+    transition: opacity 0.4s ease, transform 0.4s ease; /* Без задержки при скрытии */
+}
+
+/* Главный контейнер инфраструктуры - показывается по умолчанию */
+.infrastructure-main-container {
+    display: flex !important;
+    width: 100%;
+    height: 575px;
+    position: relative;
+    z-index: 5;
+    opacity: 1;
+    transform: translateX(0);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.infrastructure-main-container.hidden {
+    opacity: 0;
+    transform: translateX(0);
+    pointer-events: none;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.Floor_1,
+.Floor_2,
+.Floor_3,
+.Floor_4,
+.Floor_5 {
+    width: 1408px;
+    height: 575px;
+    position: relative;
+    display: flex;
+    transition: opacity 0.4s;
+    opacity: 1;
+}
+
+.Floor_Text {
+    min-height: 220px;
+    width: 390px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    overflow: visible;
+    position: relative;
+    transition: opacity 0.3s;
+    opacity: 1;
+}
+
+.Floor_Text h2 {
+    position: absolute;
+    white-space: nowrap;
+    margin-top: 60px;
+    font-weight: 700;
+    color: #878C91;
+    font-size: 45px;
+    min-width: 90px;
+}
+
+.Floor_Text h1 {
+    font-weight: 700;
+    color: #878C91;
+    font-size: 55px;
+    width: auto;
+}
+
+.Floor_Text_1,
+.Floor_Text_2 {
+    overflow: visible;
+    position: relative;
+}
+
+.Floor_Text_1 {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 27px;
+    margin-top: 110px;
+    text-align: left;
+    margin-left: 70px;
+    transition: opacity 0.3s;
+    opacity: 1;
+}
+
+.Floor_Text_1.fade-text {
+    opacity: 0;
+}
+
+.Floor_Text_2 {
+    position: relative;
+    display: flex;
+    width: auto;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+    margin-left: 60px;
+}
+
+.Floor_Text_2 span {
+    font-weight: 700;
+    font-size: 15px;
+    color: #878C91;
+}
+
+.Floor_Text_2 p1 {
+    position: relative;
+    font-weight: 500;
+    color: #878C91;
+    font-size: 14px;
+    line-height: 110%;
+}
+
+.Floor_Text p {
+    font-weight: 500;
+    color: #878C91;
+    font-size: 14px;
+    line-height: 110%;
+}
+
+.Floor_Image {
+    position: relative;
+}
+
+.Floor_Image .Slide5,
+.Floor_Image .Slide4,
+.Floor_Image .Slide3,
+.Floor_Image .Slide1,
+.Floor_Image .Slide2 {
+    transition: filter 0.3s;
+}
+
+.Slide5,
+.Slide4 {
+    width: 583px;
+    margin-left: 259px;
+    margin-top: 84px;
+    position: absolute;
+}
+
+.Slide3,
+.Slide1,
+.Slide2 {
+    width: 995px;
+    margin-top: 80px;
+    position: absolute;
+}
+
+.COB1-1 {
+    width: 387px;
+    left: 100px;
+    top: 80px;
+}
+
+.COB1-2 {
+    width: 325px;
+    top: 80px;
+    left: 568px;
+}
+
+.COB1-3 {
+    width: 249px;
+    top: 324px;
+    left: 377px;
+}
+
+.COB1-4 {
+    width: 303px;
+    top: 209px;
+    left: 643px;
+}
+
+.COB2-1 {
+    width: 263px;
+    top: 80px;
+    left: 93.5px;
+}
+
+.COB2-2 {
+    width: 223px;
+    top: 80px;
+    left: 337px;
+}
+
+.COB2-3 {
+    width: 332px;
+    top: 80px;
+    left: 552px;
+}
+
+.COB2-4 {
+    width: 374px;
+    top: 189px;
+    left: 557px;
+}
+
+.COB2-5 {
+    width: 437px;
+    top: 315px;
+    left: 556px;
+}
+
+.COB2-6 {
+    width: 578px;
+    top: 348px;
+}
+
+.COB3-1 {
+    width: 250px;
+    top: 80px;
+    left: 96px;
+}
+
+.COB3-2 {
+    width: 232px;
+    top: 80px;
+    left: 325px;
+}
+
+.COB3-3 {
+    width: 97px;
+    top: 80px;
+    left: 550px;
+}
+
+.COB3-4 {
+    width: 258px;
+    top: 81px;
+    left: 631px;
+}
+
+.COB3-5 {
+    width: 311px;
+    top: 291px;
+}
+
+.COB3-6 {
+    width: 291px;
+    top: 347px;
+    left: 286px;
+}
+
+.COB3-7 {
+    width: 326px;
+    top: 319px;
+    left: 565px;
+}
+
+.COB3-8 {
+    width: 267px;
+    top: 186px;
+    left: 561px;
+}
+
+.COB4-1 {
+    width: 223px;
+    top: 83px;
+    left: 330px;
+}
+
+.COB4-2 {
+    width: 230px;
+    top: 82px;
+    left: 552px;
+}
+
+.COB4-3 {
+    width: 276px;
+    top: 334px;
+    left: 257px;
+}
+
+.COB4-4 {
+    width: 259px;
+    top: 334px;
+    left: 584px;
+}
+
+.COB5-1 {
+    width: 167px;
+    top: 84px;
+    left: 329px;
+}
+
+.COB5-2 {
+    width: 235px;
+    top: 84px;
+    left: 547px;
+}
+
+.COB5-3 {
+    width: 292px;
+    top: 351px;
+    left: 261px;
+}
+
+.COB5-4 {
+    width: 294px;
+    top: 350px;
+    left: 551px;
+}
+
+.COB5-1,
+.COB5-2,
+.COB5-3,
+.COB5-4,
+.COB4-1,
+.COB4-2,
+.COB4-3,
+.COB4-4,
+.COB3-1,
+.COB3-2,
+.COB3-3,
+.COB3-4,
+.COB3-5,
+.COB3-6,
+.COB3-7,
+.COB3-8,
+.COB2-1,
+.COB2-2,
+.COB2-3,
+.COB2-4,
+.COB2-5,
+.COB2-6,
+.COB1-1,
+.COB1-2,
+.COB1-3,
+.COB1-4 {
+    cursor: pointer;
+    position: absolute;
+    z-index: 100;
+    transition: filter 0.2s;
+}
+
+.fade-out {
+    opacity: 0 !important;
+    pointer-events: none;
+}
+
+.fade-floor {
+    opacity: 0 !important;
+    pointer-events: none;
+}
+
+.show-floor {
+    opacity: 1 !important;
+}
